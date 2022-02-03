@@ -122,7 +122,7 @@ class subscriptions {
      */
     public function add_subscription_for_user(mixed $user, mixed $group): void {
         $rocketchatchannel = $this->channelapi->has_channel_for_group($group);
-        $rocketchatuser = $this->userapi->get_user($user);
+        $rocketchatuser = $this->userapi->get_user($user->id);
 
         $subscription = $this->has_subscription($rocketchatchannel, $rocketchatuser);
 
